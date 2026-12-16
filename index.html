@@ -85,7 +85,17 @@
     const CHECKOUTS={basic:'https://pay.cakto.com.br/ns5m6hc_1471399',complete:'https://pay.cakto.com.br/vx2ijfr_1471629',upsell:'https://pay.cakto.com.br/qyh9mes'};
     const modal=document.getElementById('upsell');const basic=document.getElementById('basicOffer');const close=document.getElementById('closeUpsell');const toast=document.getElementById('toast');let previousFocus=null;
     function showToast(message){toast.textContent=message;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),4500)}
-    function checkout(kind){const url=CHECKOUTS[kind];if(!url){showToast('Prévia da página: configure o link de pagamento '+kind+' antes de publicar.');return}window.location.href=url}
+    function checkout(kind){
+      const url=CHECKOUTS[kind];
+      if(!url){showToast('Prévia da página: configure o link de pagamento '+kind+' antes de publicar.');return}
+      const destination=new URL(url);
+      const sourceParams=new URLSearchParams(window.location.search);
+      for(const key of ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','src','sck']){
+        const value=sourceParams.get(key);
+        if(value!==null)destination.searchParams.set(key,value);
+      }
+      window.location.href=destination.toString();
+    }
     function openModal(){previousFocus=document.activeElement;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';close.focus()}
     function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';previousFocus?.focus()}
     basic.addEventListener('click',openModal);close.addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal()});document.getElementById('continueBasic').addEventListener('click',()=>checkout('basic'));document.querySelectorAll('[data-checkout]').forEach(el=>el.addEventListener('click',()=>checkout(el.dataset.checkout)));
