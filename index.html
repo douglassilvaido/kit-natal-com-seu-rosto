@@ -44,6 +44,28 @@
     @media(max-width:900px){.transform-grid{grid-template-columns:1fr}.hero-in{min-height:0}.hero-visual{order:0}.included-head .book-stack{order:0}}
     @media(max-width:600px){html{scroll-padding-top:12px}.wrap{width:calc(100% - 32px)}.section{padding:54px 0}.hero-in{padding:38px 0 32px;gap:23px}.hero-copy h1{font-size:clamp(2.25rem,9vw,3.25rem);line-height:1.07}.hero-copy>p{font-size:1.05rem}.hero-badges{margin:20px 0;gap:7px}.pill{font-size:.78rem;padding:7px 9px}.hero-visual{height:330px}.hero-visual img{width:100%;height:100%;left:0;object-position:center}.hero-note{right:10px;bottom:10px}.ribbon-in{padding:17px 0;gap:7px;text-align:left;font-size:.9rem}.gallery{padding:37px 0}.gallery-card{flex-basis:190px}.gallery-card img{height:223px}.gallery-card.scene{flex-basis:280px}.pain-card{padding:23px}.pain-card p{font-size:1.3rem}.transform-card{padding:22px}.transform-card ul{grid-template-columns:1fr;gap:8px}.transform-card li{font-size:.95rem;padding:10px 10px 10px 32px}.transform-card li:before{top:8px}.transform-grid{gap:14px;margin-top:25px}.demo-illustration{min-height:330px}.demo-stamp{white-space:normal;text-align:center;max-width:85%;font-size:.7rem}.book-stack{height:295px}.sheet{width:42%;height:225px}.sheet:nth-child(1){left:0}.sheet:nth-child(2){left:27%}.sheet:nth-child(3){left:55%}.price-grid{gap:32px;margin-top:36px}.price-card{padding:22px}.price-card.featured{border-width:3px}.price-card .sub{min-height:0}.price-card li{font-size:.96rem}.kit-preview{margin:4px 0 16px}.sticky{padding:8px 16px}.footer{padding-bottom:95px}.modal{max-height:calc(100dvh - 30px)}.modal h2{font-size:1.75rem}.modal .deal b{font-size:2.25rem}}
     @media(max-width:360px){.hero-copy h1{font-size:2.1rem}.kit-preview-main span{font-size:.65rem}.sticky .btn{font-size:.74rem;padding:10px 12px}}
+      .showcase-title{max-width:870px;color:var(--dark);margin-bottom:17px}
+    .showcase-intro{max-width:780px;margin-bottom:36px}
+    .showcase-row-title{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:34px 0 15px}
+    .showcase-row-title h3{font:700 1.7rem Georgia,serif;color:var(--dark);margin:0}
+    .showcase-row-title span{color:var(--muted);font-size:.83rem}
+    .showcase-viewport{overflow:hidden;width:100%}
+    .showcase-track{display:flex;align-items:stretch;gap:16px;width:max-content;animation:showcase-move 52s linear infinite}
+    .showcase-viewport:hover .showcase-track,.showcase-viewport:focus-within .showcase-track{animation-play-state:paused}
+    .showcase-repeat{display:contents}
+    .showcase-photo{position:relative;flex:none;width:clamp(310px,44vw,550px);height:325px;overflow:hidden;border-radius:20px;background:#ead9bd}
+    .showcase-photo img{width:100%;height:100%;object-fit:cover}
+    .showcase-photo>div{position:absolute;inset:auto 0 0;padding:34px 19px 16px;background:linear-gradient(transparent,#142d25dc);color:#fff;display:grid;gap:3px}
+    .showcase-photo b{font-size:1.12rem}.showcase-photo span{font-size:.75rem}
+    .showcase-molds{animation-duration:60s}
+    .showcase-mold{flex:none;width:215px;height:275px;border:1px solid var(--line);border-radius:17px;background:#fff;padding:14px;display:flex;flex-direction:column}
+    .showcase-mold img{width:100%;height:205px;object-fit:contain}
+    .showcase-mold b{color:var(--dark);font-size:.94rem;margin-top:5px}
+    .showcase-mold span{color:var(--muted);font-size:.78rem}
+    .showcase-note{color:var(--muted);font-size:.84rem;margin:16px 0 0}
+    @keyframes showcase-move{to{transform:translateX(calc(-50% - 8px))}}
+    @media(max-width:600px){.showcase-row-title{display:block}.showcase-row-title span{display:block;margin-top:4px}.showcase-photo{width:82vw;height:260px}.showcase-mold{width:170px;height:230px}.showcase-mold img{height:165px}}
+    @media(prefers-reduced-motion:reduce){.showcase-viewport{overflow-x:auto}.showcase-track{animation:none}}
   </style>
 <script src="/api/tracking" defer></script>
 <script type="text/javascript">
@@ -67,7 +89,55 @@
 
     <section class="section demo" id="como-funciona"><div class="wrap demo-grid"><div class="demo-illustration" aria-label="Prévia de quatro moldes reais do kit"><span class="demo-stamp">Prévia de moldes reais · rostos ainda vazios</span><img src="assets/Molde-santa-classico.png" alt="Molde Papai Noel"><img src="assets/Molde-duende-classico.png" alt="Molde duende"><img src="assets/Molde-rena-classico.png" alt="Molde rena"><img src="assets/Molde-boneco-classico.png" alt="Molde boneco de neve"></div><div><span class="eyebrow">Você consegue fazer</span><h2>Escolha, personalize e imprima. Sem criar o personagem do zero.</h2><div class="steps"><div class="step"><i>1</i><div><b>Escolha o molde</b><p>Escolha um dos moldes individuais e selecione o personagem e a variação que combina com sua foto.</p></div></div><div class="step"><i>2</i><div><b>Coloque seu rosto</b><p>No Canva gratuito, envie uma foto do dispositivo, encaixe em uma moldura circular e posicione o personagem por cima.</p></div></div><div class="step"><i>3</i><div><b>Baixe para imprimir</b><p>Exporte em PDF para impressão, imprima em A4 e recorte pela borda. O guia mostra o caminho.</p></div></div></div><p class="small">O PDF também pode ser impresso sem personalização. Para encaixar a foto atrás da abertura do rosto, use os moldes individuais com fundo transparente.</p><a class="btn green" href="#precos">Escolher meu kit →</a></div></div></section>
 
-    <section class="section included" id="conteudo"><div class="wrap"><div class="included-head"><div><span class="eyebrow">O produto principal</span><h2>No Kit Completo, são <em>120 moldes</em> prontos para ganhar o rosto de quem você escolher.</h2><p class="intro">Papai Noel, Mamãe Noel, duendes, renas, bonecos de neve, anjos, presentes, árvore, quebra-nozes e outros personagens em variações de cor e pose. Você recebe os arquivos reais, separados para personalizar e imprimir.</p><div class="hero-badges"><span class="pill">120 moldes individuais</span><span class="pill">PDF com 120 páginas A4</span><span class="pill">Guia de uso no Canva gratuito</span></div></div><div class="book-stack" aria-label="Páginas reais do kit"><div class="sheet"><img src="assets/Molde-santa-classico.png" alt="Página real com molde Papai Noel"></div><div class="sheet"><img src="assets/Molde-duende-classico.png" alt="Página real com molde duende"></div><div class="sheet"><img src="assets/Molde-rena-classico.png" alt="Página real com molde rena"></div></div></div><div class="included-list"><div class="include-item"><span>🎅</span><h3>120 personagens para personalizar</h3><p>Cada molde tem um espaço vazado para encaixar a foto da pessoa que você escolher.</p></div><div class="include-item"><span>🖨️</span><h3>PDF A4 para imprimir</h3><p>Um PDF reúne todos os moldes em páginas individuais, prontos para imprimir e recortar.</p></div><div class="include-item"><span>🎨</span><h3>Canva gratuito, com guia</h3><p>Passos para enviar os moldes e suas fotos ao Canva e exportar sem recorrer a elementos pagos.</p></div><div class="include-item"><span>💾</span><h3>Use mais de uma foto</h3><p>Repita o processo com diferentes pessoas e personagens. Você escolhe o tamanho e a quantidade de impressões.</p></div></div></div></section>
+    <section class="section included" id="conteudo">
+  <div class="wrap">
+    <span class="eyebrow">O produto principal</span>
+    <h2 class="showcase-title">Veja o que sua família pode criar com os moldes.</h2>
+    <p class="intro showcase-intro">No Kit Completo, são <strong>120 moldes</strong> para personalizar com suas fotos. Escolha o personagem, coloque o rosto no Canva gratuito, imprima e recorte.</p>
+    <div class="showcase-row-title"><h3>Imagine a cena em casa</h3><span>5 cenas ilustrativas de uso</span></div>
+    <div class="showcase-viewport" aria-label="Cenas ilustrativas de uso do kit">
+      <div class="showcase-track showcase-photos">
+<article class="showcase-photo"><img src="assets/carrossel-preparar.jpg" alt="Mãe e filha montando recortes ilustrativos" loading="lazy"><div><b>Personalizar e recortar</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/hero-familia-simulada.png" alt="Família preparando personagens impressos, cena ilustrativa" loading="lazy"><div><b>Preparando os personagens</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/carrossel-janela.jpg" alt="Avó e neto decorando a janela, cena ilustrativa" loading="lazy"><div><b>Decorar a janela</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/carrossel-ceia.jpg" alt="Duas pessoas decorando a mesa da ceia, cena ilustrativa" loading="lazy"><div><b>Arrumar a mesa da ceia</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/decoracao-porta-simulada.png" alt="Família com personagens na porta, cena ilustrativa" loading="lazy"><div><b>Decorando juntos</b><span>Cena ilustrativa</span></div></article>
+        <div class="showcase-repeat" aria-hidden="true">
+<article class="showcase-photo"><img src="assets/carrossel-preparar.jpg" alt="" loading="lazy"><div><b>Personalizar e recortar</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/hero-familia-simulada.png" alt="" loading="lazy"><div><b>Preparando os personagens</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/carrossel-janela.jpg" alt="" loading="lazy"><div><b>Decorar a janela</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/carrossel-ceia.jpg" alt="" loading="lazy"><div><b>Arrumar a mesa da ceia</b><span>Cena ilustrativa</span></div></article>
+<article class="showcase-photo"><img src="assets/decoracao-porta-simulada.png" alt="" loading="lazy"><div><b>Decorando juntos</b><span>Cena ilustrativa</span></div></article>
+        </div>
+      </div>
+    </div>
+    <div class="showcase-row-title"><h3>Personagens e paletas do material</h3><span>8 amostras reais do Kit Completo</span></div>
+    <div class="showcase-viewport" aria-label="Moldes reais em diferentes cores">
+      <div class="showcase-track showcase-molds">
+<article class="showcase-mold"><img src="assets/carrossel-mama-noel-gelo.jpg" alt="Molde real Mamãe Noel, cor Azul gelo" loading="lazy"><b>Mamãe Noel</b><span>Azul gelo</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-duende-esmeralda.jpg" alt="Molde real Duende, cor Esmeralda" loading="lazy"><b>Duende</b><span>Esmeralda</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-rena-cranberry.jpg" alt="Molde real Rena, cor Cranberry" loading="lazy"><b>Rena</b><span>Cranberry</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-boneca-neve.jpg" alt="Molde real Boneca de neve, cor Colorido" loading="lazy"><b>Boneca de neve</b><span>Colorido</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-arvore-classico.jpg" alt="Molde real Árvore, cor Clássico" loading="lazy"><b>Árvore</b><span>Clássico</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-biscoito-esmeralda.jpg" alt="Molde real Biscoito, cor Esmeralda" loading="lazy"><b>Biscoito</b><span>Esmeralda</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-pinguim-gelo.jpg" alt="Molde real Pinguim, cor Azul gelo" loading="lazy"><b>Pinguim</b><span>Azul gelo</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-quebra-nozes.jpg" alt="Molde real Quebra-nozes, cor Colorido" loading="lazy"><b>Quebra-nozes</b><span>Colorido</span></article>
+        <div class="showcase-repeat" aria-hidden="true">
+<article class="showcase-mold"><img src="assets/carrossel-mama-noel-gelo.jpg" alt="" loading="lazy"><b>Mamãe Noel</b><span>Azul gelo</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-duende-esmeralda.jpg" alt="" loading="lazy"><b>Duende</b><span>Esmeralda</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-rena-cranberry.jpg" alt="" loading="lazy"><b>Rena</b><span>Cranberry</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-boneca-neve.jpg" alt="" loading="lazy"><b>Boneca de neve</b><span>Colorido</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-arvore-classico.jpg" alt="" loading="lazy"><b>Árvore</b><span>Clássico</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-biscoito-esmeralda.jpg" alt="" loading="lazy"><b>Biscoito</b><span>Esmeralda</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-pinguim-gelo.jpg" alt="" loading="lazy"><b>Pinguim</b><span>Azul gelo</span></article>
+<article class="showcase-mold"><img src="assets/carrossel-quebra-nozes.jpg" alt="" loading="lazy"><b>Quebra-nozes</b><span>Colorido</span></article>
+        </div>
+      </div>
+    </div>
+    <p class="showcase-note">Os moldes exibidos são arquivos reais, ainda sem rostos. As cenas com pessoas são ilustrativas; você personaliza, imprime e recorta os seus arquivos.</p>
+<div class="included-list"><div class="include-item"><span>🎅</span><h3>120 personagens para personalizar</h3><p>Cada molde tem um espaço vazado para encaixar a foto da pessoa que você escolher.</p></div><div class="include-item"><span>🖨️</span><h3>PDF A4 para imprimir</h3><p>Um PDF reúne todos os moldes em páginas individuais, prontos para imprimir e recortar.</p></div><div class="include-item"><span>🎨</span><h3>Canva gratuito, com guia</h3><p>Passos para enviar os moldes e suas fotos ao Canva e exportar sem recorrer a elementos pagos.</p></div><div class="include-item"><span>💾</span><h3>Use mais de uma foto</h3><p>Repita o processo com diferentes pessoas e personagens. Você escolhe o tamanho e a quantidade de impressões.</p></div></div>
+  </div>
+</section>
 
     <section class="section uses"><div class="wrap uses-layout"><div><span class="eyebrow">Veja a ideia em uso</span><h2>Da tela para a porta, a parede, a mesa ou uma lembrancinha.</h2><p class="intro">Os moldes viram uma brincadeira que começa na escolha das fotos e continua quando cada pessoa se vê na decoração.</p><div class="use-list"><div>Porta e janela de vidro</div><div>Painel da família</div><div>Fotos e cartões</div><div>Enfeites da ceia</div><div>Atividade escolar</div><div>Surpresa no escritório</div></div><p class="small">Imagem de aplicação simulada. O acabamento depende da foto, papel, impressão e recorte escolhidos.</p></div><img src="assets/decoracao-porta-simulada.png" loading="lazy" alt="Simulação de porta de vidro decorada com personagens de Natal com rostos de família"></div></section>
 
